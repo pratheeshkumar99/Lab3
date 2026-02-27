@@ -1,0 +1,2 @@
+docker build -t wine-app -f dockerfile .
+docker run -p 5001:5001 wine-app
